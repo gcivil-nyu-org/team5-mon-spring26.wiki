@@ -1,4 +1,4 @@
-![alt](url)
+![Design Analysis Image](docs/assets/wiki.png)
 # Treestagram Project Requirements
 
 This page outlines the user roles, functional requirements (Epics), and system behaviors for the Treestagram platform.
