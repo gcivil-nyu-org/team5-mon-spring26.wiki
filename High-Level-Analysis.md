@@ -1,3 +1,5 @@
+## High-Level Context Diagram
+
 ![Design Analysis Image](https://github.com/gcivil-nyu-org/team5-mon-spring26/blob/develop/assests/simpleUseCaseDiagram.png)
 # Design Analysis: Treestagram Platform
 
