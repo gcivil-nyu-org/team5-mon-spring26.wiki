@@ -1,4 +1,4 @@
-![Design Analysis Image](../assets/wiki.png?raw=true)
+![Design Analysis Image](https://github.com/gcivil-nyu-org/team5-mon-spring26/blob/develop/assests/wiki.png)
 # Treestagram Project Requirements
 
 This page outlines the user roles, functional requirements (Epics), and system behaviors for the Treestagram platform.
