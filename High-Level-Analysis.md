@@ -1,4 +1,4 @@
-![Design Analysis Image](https://github.com/gcivil-nyu-org/team5-mon-spring26/blob/develop/assests/wiki.png)
+![Design Analysis Image](https://github.com/gcivil-nyu-org/team5-mon-spring26/blob/develop/assests/simpleUseCaseDiagram.png)
 # Design Analysis: Treestagram Platform
 
 ## User Personas
